@@ -2,16 +2,19 @@
 
 # Testlib Official Documentation
 
-- [Testlib-Codeforces](https://codeforces.com/testlib)
-- [Testlib-Github](https://github.com/MikeMirzayanov/testlib)
+[Testlib-Codeforces](https://codeforces.com/testlib)
+
+[Testlib-Github](https://github.com/MikeMirzayanov/testlib)
 
 # Testlib Community Usage Documentation
 
-- [Testlib-OIWiki](https://oi-wiki.org/tools/testlib)
+[OIWiki](https://oi-wiki.org/tools/testlib)
+
+[Luogu](https://www.luogu.com.cn/blog/StudyingFather/testlib-guide)
 
 # Personal Usage Documentation
 
-- [Personal Usage Documentation](http://scpc.fun/discussion-detail/254)
+[Personal Usage Documentation](http://scpc.fun/discussion-detail/254)
 
 **The following is from the personal usage documentation**
 
