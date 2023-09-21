@@ -14,4 +14,4 @@
 
 更新时候替换相关文件即可以更新到最新版。
 
-3、简单了解和掌握如何用`testlib.h`出题：[如何使用Testlib生成数据](CN_use_testlib)
+3、简单了解和掌握如何用`testlib.h`出题：[如何使用Testlib](CN_use_testlib)
