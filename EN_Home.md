@@ -1,4 +1,4 @@
-**All text translated by ChatGPT.**
+**All text translated by ChatGPT**
 
 <div align="center">
     <h1>Generator</h1>
