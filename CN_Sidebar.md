@@ -1,9 +1,9 @@
-**中文文档**
+# 中文文档
 
 前言
 
-  -[首页](CN_Home)
+[首页](CN_Home)
 
-**English Wiki**
+# English Wiki
 
   [Home](EN_Home)
