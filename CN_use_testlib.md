@@ -4,9 +4,11 @@
 
 [Testlib-Github](https://github.com/MikeMirzayanov/testlib)
 
-# Testlib 民间使用文档
+# 民间使用文档
 
-[Testlib-OIWiki](https://oi-wiki.org/tools/testlib)
+[OIWiki](https://oi-wiki.org/tools/testlib)
+
+[Luogu](https://www.luogu.com.cn/blog/StudyingFather/testlib-guide)
 
 # 个人使用文档
 
