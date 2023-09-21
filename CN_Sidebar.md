@@ -4,6 +4,8 @@
 
 **前置知识**
 
+- [快速入门](CN_quick_start)
+
 - [如何使用Testlib](CN_use_testlib)
 
 
