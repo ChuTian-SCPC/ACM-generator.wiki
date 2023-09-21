@@ -37,9 +37,9 @@ MIT协议
 
 - [ ] 对拍
 
-  - [x] Windows的对拍
+  - [x] 支持Windows
 
-  - [ ] Linux的对拍
+  - [ ] 支持Linux
 
 - [ ] 树和图生成函数
 
