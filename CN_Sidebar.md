@@ -1,3 +1,5 @@
-[Home](CN_Home)
+**中文文档**
+  [首页](CN_Home)
 
-[Home](EN_Home)
+**English Wiki**
+  [Home](EN_Home)
