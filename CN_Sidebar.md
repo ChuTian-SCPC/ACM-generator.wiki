@@ -4,7 +4,7 @@
 
 **前置知识**
 
-- [如何使用Testlib生成数据](CN_use_testlib)
+- [如何使用Testlib](CN_use_testlib)
 
 
 ### English Wiki
@@ -13,4 +13,4 @@
 
 **Background knowledge**
 
-- [How to Generate Data Using Testlib](EN_use_testlib)
+- [How to Use Testlib](EN_use_testlib)
