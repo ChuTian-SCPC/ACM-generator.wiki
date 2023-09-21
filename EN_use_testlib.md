@@ -15,28 +15,6 @@
 
 **The following is from the personal usage documentation**
 
-## Why Use testlib.h for Writing Generators?
-
-To understand why to use testlib.h, you need to know what makes a good data generator. Let's take a look at testlib.h's definition of a good generator (translated from OIWIKI): A good generator should satisfy this point: **It should produce the same output for the same input in any environment**.
-
-Of course, someone might ask why. Let me explain briefly.
-
-**First**, for the `rand()` function, the maximum value it can randomize depends on `RAND_MAX`, which can vary on different compilers and systems. So, this value is uncertain. It might lead to a random data range much smaller than the range you set for your problem, which can allow all sorts of strange solutions to pass.
-
-The simplest example: in some cases, `RAND_MAX = 32767`. So, if your data range is $1\sim 10^9$, the data you randomize will allow $O(n)$ solutions to pass, which is clearly unacceptable as problem data!
-
-Of course, you might think you can randomize two numbers and multiply them to reach the upper limit. But if you examine the distribution of the results of multiplying two integers, you'll find that this approach is flawed because the data is unbalanced.
-
-Therefore, `rand()` should **never** be used in a generator!
-
-Some may choose `mt19937` or `uniform_int_distribution`. These two do not have the issue of an insufficient range, but the problem lies in what `testlib.h` itself states: its output may not necessarily be the same for any input in any environment. Aside from various environments, when most people generate data, they use timestamps as seeds to ensure that the random values are not the same every time.
-
-The problem with this approach is that if you encounter an error, it becomes difficult to reproduce. For a very low probability error, if you use the above random generator to check, once you haven't saved the error, it becomes challenging to reproduce it. Or, from another perspective, if you want to share some erroneous examples with others, and these erroneous examples are large, why would you choose to share a large file rather than a piece of generator code and a few parameters?
-
-A good generator is very helpful for reproducing errors and collaborating on problem creation. Not to mention that it also provides many useful functions to help generate data more quickly.
-
-Of course, if you think you can encapsulate `mt19937` or `uniform_int_distribution`, why not use the more convenient `testlib.h`?
-
 ## Common Functions
 
 For `testlib.h`, I have only used a few functions, and I will try to list what I know. You can explore more usages on your own.
