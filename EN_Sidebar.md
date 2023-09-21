@@ -1,8 +1,8 @@
 **中文侧边栏：**
 
-- [首页](Home_CN)
+- [首页](CN_Home)
 
 **English Sidebar:**
 
-- [Home](Home_EN)
+- [Home](EN_Home)
 
