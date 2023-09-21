@@ -2,7 +2,8 @@
     <h1>Genertor</h1>
 </div>
 
-[![GitHub stars](https://img.shields.io/github/stars/ChuTian-SCPC/problem_tool.svg)](https://github.com/ChuTian-SCPC/problem_tool/stargazers)
+[![version](v0.2.0)](https://github.com/ChuTian-SCPC/problem_tool)
+[![license](MIT)](https://github.com/ChuTian-SCPC/problem_tool/blob/main/LICENSE)
 
 ### Generator是什么
 
