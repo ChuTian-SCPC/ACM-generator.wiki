@@ -25,7 +25,7 @@ Generator can easily perform local testing with built-in checkers commonly found
 
 Requires support for C++11, Python 3. The command `python` should be available locally (on Windows).
 
-Place `testlib.h`, `generator.hpp`, and the `checker` folder in the same directory. They can be placed in either the **standard library location** or the **working directory**.
+Place `testlib.h`, `generator.h`, and the `checker` folder in the same directory. They can be placed in either the **standard library location** or the **working directory**.
 
 ## Open Source License
 
