@@ -1,6 +1,8 @@
 **中文文档**
 
-  [首页](CN_Home)
+前言
+
+  -[首页](CN_Home)
 
 **English Wiki**
 
