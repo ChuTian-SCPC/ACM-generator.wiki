@@ -11,7 +11,7 @@
 
 [English Wiki](EN_Home)
 
-### What is Generator
+## What is Generator
 
 Generator is a utility library for problem generation based on the testlib.h library. (Of course, its functionality is not limited to data generation anymore.)
 
@@ -21,17 +21,17 @@ Generator can easily generate test data.
 
 Generator can easily perform local testing with built-in checkers commonly found in testlib.
 
-### How to Use Generator
+## How to Use Generator
 
 Requires support for C++11, Python 3. The command `python` should be available locally (on Windows).
 
 Place `testlib.h`, `generator.hpp`, and the `checker` folder in the same directory. They can be placed in either the **standard library location** or the **working directory**.
 
-### Open Source License
+## Open Source License
 
 MIT License
 
-### Features Implemented
+## Features Implemented
 
 - [x] Basic data generation functions
 
