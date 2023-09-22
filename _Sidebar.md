@@ -30,6 +30,10 @@
 
 **生成测试样例**
 
+- [函数生成](CN_testcase_func)
+
+- [程序生成](CN_testcase_exe)
+
 ### English Wiki
 
 [Home](EN_Home)
