@@ -2,6 +2,7 @@
 
 [首页](CN_Home)
 
+
 **前置知识**
 
 - [快速入门](CN_quick_start)
@@ -10,7 +11,7 @@
 
 **生成数据**
 
-[概述](CN_rand_home)
+[随机数概述](CN_rand_home)
 
 - [随机整数](CN_rand_int)
 
