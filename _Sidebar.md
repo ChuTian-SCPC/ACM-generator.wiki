@@ -10,7 +10,7 @@
 
 **生成数据**
 
-- [目录](CN_rand_home)
+[目录](CN_rand_home)
 
 
 ### English Wiki
