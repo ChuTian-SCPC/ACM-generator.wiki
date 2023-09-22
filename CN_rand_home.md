@@ -6,9 +6,9 @@
 
 [随机绝对值](CN_rand_abs)
 
-随机字符
+[随机字符](CN_rand_char)
 
-随机字符串
+[随机字符串](CN_rand_string)
 
 随机排列
 
