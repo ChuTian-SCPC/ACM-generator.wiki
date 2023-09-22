@@ -37,7 +37,7 @@
 
 **对拍**
 
-- [对拍](CN_test)
+- [对拍](CN_test_cmd)
 
 
 ### English Wiki
