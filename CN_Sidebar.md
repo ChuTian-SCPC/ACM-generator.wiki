@@ -8,6 +8,10 @@
 
 - [如何使用Testlib](CN_use_testlib)
 
+**生成数据**
+
+- [目录](CN_rand_home)
+
 
 ### English Wiki
 
