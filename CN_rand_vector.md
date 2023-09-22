@@ -80,7 +80,7 @@ Output:
 
 **存在问题**: 
 
-由于不是等概率随机的，所以生成的数列在很多情况（ $size$较大，$sum$ 在 $[from\times size,to \times size]$ 中间）下**非常不均匀**！
+由于不是等概率随机的，所以生成的数列在很多情况（ $size$ 较大，$sum$ 在 $[from\times size,to \times size]$ 中间）下**非常不均匀**！
 
 实例中的`b`数组就存在**非常不均匀**的现象！
 
