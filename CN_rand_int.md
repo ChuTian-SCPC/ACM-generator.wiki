@@ -24,4 +24,29 @@ long long rand_int(T from, U to)
 
 **注意**：输入的参数大小不能超过`long long`的范围。
 
+### 示例：
+
+```cpp
+#include<bits/stdc++.h>
+#include"generator.h"
+
+using namespace std;
+using namespace generator::all;
+
+int main(int argc,char * argv[])
+{
+    registerGen(argc,argv,1);
+    long long a = 10;
+    auto x = rand_int(3,a);
+    cout<<x<<endl;
+    return 0;
+}
+
+/*
+Output:
+4
+*/
+
+```
+
 
