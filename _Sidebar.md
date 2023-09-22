@@ -12,7 +12,21 @@
 
 [目录](CN_rand_home)
 
+- [随机整数](CN_rand_int)
 
+- [随机浮点数](CN_rand_real)
+
+- [随机绝对值](CN_rand_abs)
+
+- [随机字符](CN_rand_char)
+
+- [随机字符串](CN_rand_string)
+
+- [随机排列](CN_rand_permutation)
+
+- [随机数组](CN_rand_vector)
+
+- [不等概率随机](CN_rand_prob)
 ### English Wiki
 
 [Home](EN_Home)
