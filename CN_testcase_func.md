@@ -39,13 +39,13 @@ int main(int argc,char * argv[])
 
 使用宏：`make_inputs(__start, __end, __Func, ...)`
 
-表示的含义是：生成编号从 $\textunderscore\textunderscore start$ 到 $\textunderscore\textunderscore end$ 的输入文件，后缀为`.in`，使用函数`\textunderscore\textunderscore Func`。传入的参数支持格式化形式，默认为空。
+表示的含义是：生成编号从 $\textunderscore\textunderscore start$ 到 $\textunderscore\textunderscore end$ 的输入文件，后缀为`.in`，使用函数 $\textunderscore\textunderscore Func$ 。传入的参数支持格式化形式，默认为空。
 
 ### 输出样例
 
 使用宏：`make_outputs(__start,__end,__Func)`
 
-表示的含义是：生成编号从 $\textunderscore\textunderscore start$ 到 $\textunderscore\textunderscore end$ 的输出文件，后缀为`.out`，使用函数`\textunderscore\textunderscore Func`。
+表示的含义是：生成编号从 $\textunderscore\textunderscore start$ 到 $\textunderscore\textunderscore end$ 的输出文件，后缀为`.out`，使用函数 $\textunderscore\textunderscore Func$ 。
 
 **示例**
 
