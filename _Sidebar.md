@@ -10,7 +10,7 @@
 
 **生成数据**
 
-[目录](CN_rand_home)
+[概述](CN_rand_home)
 
 - [随机整数](CN_rand_int)
 
