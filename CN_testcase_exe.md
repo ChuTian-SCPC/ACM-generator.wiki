@@ -1,5 +1,7 @@
 ## 使用方法
 
+数据在工作目录下新建一个`testcases`文件夹放入。
+
 ### 输入样例
 
 函数接口为：```void make_inputs_exe(int start,int end,const char* format = "",...)```。
