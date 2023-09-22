@@ -24,7 +24,7 @@ long long rand_int(T from, U to)
 
 **注意**：输入的参数大小不能超过`long long`的范围。
 
-### 示例：
+### 示例
 
 ```cpp
 #include<bits/stdc++.h>
