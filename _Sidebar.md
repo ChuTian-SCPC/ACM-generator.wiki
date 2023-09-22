@@ -27,6 +27,9 @@
 - [随机数组](CN_rand_vector)
 
 - [不等概率随机](CN_rand_prob)
+
+**生成测试样例**
+
 ### English Wiki
 
 [Home](EN_Home)
