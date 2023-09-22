@@ -14,7 +14,7 @@
 
 在代码中使用命令空间：`using namespace generator::all;`
 
-命令空间`generator::all`中包括，如需单独使用可以自行选择：
+命令空间`generator::all`中包括以下命令空间，如需单独使用可以自行选择：
 
 ```cpp
 using namespace generator::msg;
