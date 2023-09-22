@@ -12,6 +12,8 @@
 
 放在**标准库位置**或**工作目录**均可。
 
+更新时候替换相关文件即可以更新到最新版。
+
 在代码中使用命令空间：`using namespace generator::all;`
 
 命令空间`generator::all`中包括以下命令空间，如需单独使用可以自行选择：
@@ -21,7 +23,5 @@ using namespace generator::msg;
 using namespace generator::rand;
 using namespace generator::io;
 ```
-
-更新时候替换相关文件即可以更新到最新版。
 
 3、简单了解和掌握如何用`testlib.h`出题：[如何使用Testlib](CN_use_testlib)
