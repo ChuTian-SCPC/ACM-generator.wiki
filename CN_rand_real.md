@@ -43,8 +43,8 @@ int main(int argc,char * argv[])
 
 /*
 Output:
-WARN Input is not a real number, change it to 1.000000.Please ensure it's correct.
-1.30607
+WARN Input is not a real number, change it to 1.000000.Please ensure it's correct.(stderr)
+1.30607(stdout)
 */
 
 ```
@@ -57,12 +57,44 @@ WARN Input is not a real number, change it to 1.000000.Please ensure it's correc
 
 由于```rnd.next()```都是左闭右开。所以会做等效处理：
 
-[from,to) $\rightarrow$ [from,to)
+$[from,to) \rightarrow [from,to)$
 
-[from,to] $\rightarrow$ [from,to+eps)
+$[from,to] \rightarrow [from,to+eps)$
 
-(from,to] 
+$(from,to] \rightarrow [from+eps,to+eps)$
 
+$(from,to) \rightarrow [from+eps,to)$
+
+其中 $eps$ 为 $from$ 和 $to$ 中精度最小的(最小值为 $10^{-1}$ )。
+
+格式中也支持科学计数法，在统计精度的时候也会把科学计数法考虑上。
+
+这样的精度会保证，输出```%.xlf```的时候。对于左开区间，小数点后的第 $x$ 位至少为 $1$，永远大于 $from$；对于右闭区间, 结果永远不可能达到 $to+eps$ ，永远小于等于 $to$ 。
+
+**示例**
+
+```cpp
+#include<bits/stdc++.h>
+#include"generator.h"
+
+using namespace std;
+using namespace generator::all;
+
+int main(int argc,char * argv[])
+{
+    registerGen(argc,argv,1);
+    double a = rand_real("[1.0,2.0)"); // equal to rand_real(1.0,2.0)
+    double b = rand_real("[1.0,%.5lf]",2.0); // equla to rand_real(1.0,2.00001), accuarcy = 10^-5
+    double c = rand_real("(%d,%d]",1,2); // equal to rand_real(1.1,2.1), accuarcy = 10^-1
+    double d = rand_real("(10.3e-5,2E-2)"); // equal to rand_real(0.000104,0.02), accuarcy = 10^-6
+    cout<<a<<" "<<b<<" "<<c<<" "<<d<<endl;
+    return 0;
+}
+/*
+Output:
+1.30607 1.32833 1.29294 0.0186083
+*/
+```
 
 
 
