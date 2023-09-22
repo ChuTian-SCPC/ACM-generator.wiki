@@ -12,7 +12,7 @@ std::vector<T> rand_sum(int size,T sum,T min_part)
 
 第一个是返回一个长度为 $size$ 的数组，总和为 $sum$, 且数组中元素均为正整数。
 
-第二个是返回一个长度为 $size$ 的数组，总和为 $sum$, 且数组中元素均不小于 $min-part$。
+第二个是返回一个长度为 $size$ 的数组，总和为 $sum$, 且数组中元素均不小于 $min\_part$。
 
 ### 额外的函数接口
 
