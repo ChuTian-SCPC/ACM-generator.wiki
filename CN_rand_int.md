@@ -1,6 +1,6 @@
-### 使用方法
+## 使用方法
 
-函数接口为：
+### 和Testlib相同的函数接口
 
 ```cpp
 T rand_int(T n)
@@ -12,19 +12,15 @@ T rand_int(T from, T to)
 
 用法等同于`rnd.next()`传入的参数为整型变量。
 
-**额外内容：**
+### 额外的函数接口
 
-提供了函数接口:
-
-```cpp
-long long rand_int(T from, U to)
-```
+#### long long rand_int(T from, U to)
 
 可以在传入的整型类型不一致的时候使用该函数。
 
 **注意**：输入的参数大小不能超过`long long`的范围。
 
-### 示例
+**示例**
 
 ```cpp
 #include<bits/stdc++.h>
