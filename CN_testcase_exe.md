@@ -41,5 +41,5 @@ int main(int argc,char * argv[])
 
 工作目录下的`std`(Linux)
 
-### Todo:
+### Todo
 - [ ] 支持自定义std和data的路径。
