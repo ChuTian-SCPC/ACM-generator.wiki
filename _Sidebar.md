@@ -37,6 +37,7 @@
 
 **对拍**
 
+- [对拍](CN_test)
 
 
 ### English Wiki
