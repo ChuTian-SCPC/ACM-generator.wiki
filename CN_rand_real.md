@@ -84,7 +84,7 @@ int main(int argc,char * argv[])
 {
     registerGen(argc,argv,1);
     double a = rand_real("[1.0,2.0)"); // equal to rand_real(1.0,2.0)
-    double b = rand_real("[1.0,%.5lf]",2.0); // equla to rand_real(1.0,2.00001), accuarcy = 10^-5
+    double b = rand_real("[1.0,%.5lf]",2.0); // equal to rand_real(1.0,2.00001), accuarcy = 10^-5
     double c = rand_real("(%d,%d]",1,2); // equal to rand_real(1.1,2.1), accuarcy = 10^-1
     double d = rand_real("(10.3e-5,2E-2)"); // equal to rand_real(0.000104,0.02), accuarcy = 10^-6
     cout<<a<<" "<<b<<" "<<c<<" "<<d<<endl;
