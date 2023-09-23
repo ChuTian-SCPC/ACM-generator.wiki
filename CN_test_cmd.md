@@ -18,9 +18,9 @@ WA 答案错误
 
 TLE 超时 $1.5$ 倍以上
 
-TLE(AC) 超时$1.5$ 倍之内，并且答案正确
+TLE(AC) 超时 $1.5$ 倍之内，并且答案正确
 
-TLE(WA) 超时$1.5$ 倍之内，并且答案错误
+TLE(WA) 超时 $1.5$ 倍之内，并且答案错误
 
 ERROR 程序运行错误
 
@@ -45,7 +45,7 @@ wcmp // checker/wcmp.exe
 
 函数接口为：`void compare(int start,int end,int time_limit,Checker checker,Args ... args)`。
 
-表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit$ (ms),使用的判题器为 $checker$，对拍的程序路径为 $args$。
+表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit(ms)$ ,使用的判题器为 $checker$，对拍的程序路径为 $args$。
 
 可以对多个程序同时对拍。
 
@@ -53,7 +53,7 @@ wcmp // checker/wcmp.exe
 
 函数接口为：`void compare(int start,int end,int time_limit,std::string checker,Args ... args)`。
 
-表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit$ (ms),使用的判题器路径为 $checker$，对拍的程序路径为 $args$。
+表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit(ms)$ ,使用的判题器路径为 $checker$，对拍的程序路径为 $args$。
 
 可以对多个程序同时对拍。
 
