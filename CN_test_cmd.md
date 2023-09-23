@@ -45,17 +45,13 @@ wcmp // checker/wcmp.exe
 
 函数接口为：`void compare(int start,int end,int time_limit,Checker checker,Args ... args)`。
 
-表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit(ms)$ ,使用的判题器为 $checker$，对拍的程序路径为 $args$。
-
-可以对多个程序同时对拍。
+表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit(ms)$ ,使用的判题器为 $checker$。对拍的程序路径为 $args$，可以对**多个**程序同时对拍。
 
 ### 使用自定义checker对拍
 
 函数接口为：`void compare(int start,int end,int time_limit,std::string checker,Args ... args)`。
 
-表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit(ms)$ ,使用的判题器路径为 $checker$，对拍的程序路径为 $args$。
-
-可以对多个程序同时对拍。
+表示的含义：对 $start$ 和 $end$ 的样例测试，时间限制为 $time\textunderscore limit(ms)$ ,使用的判题器的路径为 $checker$。对拍的程序路径为 $args$，可以对**多个**程序同时对拍。
 
 ### Todo
 
