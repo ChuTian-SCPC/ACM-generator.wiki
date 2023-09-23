@@ -28,7 +28,7 @@ int main()
 
 ```cpp
 #include<bits/stdc++.h>
-#include"../generator.h"
+#include"generator.h"
 
 using namespace std;
 using namespace generator::all;
