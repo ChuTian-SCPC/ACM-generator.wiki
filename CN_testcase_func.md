@@ -4,13 +4,17 @@
 
 ### 伪装注册
 
+由于使用函数的时候，给随机函数传入的参数不是依靠命令行的，所以可以不用注册Generator，而是伪装注册。
+
 可以使用```init_gen()```伪装注册Generator。
+
+这样如果命令行传入参数运行代码，代码的结果也不会改变，
 
 **注意**：这样的方式并不一定安全，请谨慎使用！
 
 ```cpp
 #include<bits/stdc++.h>
-#include"../generator.h"
+#include"generator.h"
 
 using namespace std;
 using namespace generator::all;
@@ -87,10 +91,15 @@ int main()
     return 0;
 }
 /*
+testcases/
 1.in 2 5 
 2.in 6 5
 3.in 20 10
 4.in 15 20
+1.out 7
+2.out 11
+3.out 30
+4.out 35
 */
 ```
 
