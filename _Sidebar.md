@@ -35,6 +35,8 @@
 
 - [程序生成](CN_testcase_exe)
 
+  - [自定义文件路径](CN_testcase_exe_change)
+
 **对拍**
 
 - [本地对拍](CN_test_cmd)
