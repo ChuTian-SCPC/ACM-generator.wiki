@@ -111,5 +111,4 @@ int main()
 */
 ```
 
-### Todo
-- [x] 支持自定义std和data的路径。
+如果需要**自定义**相关文件的路径，请查看[自定义文件路径](CN_testcase_exe_change)。
