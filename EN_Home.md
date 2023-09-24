@@ -33,6 +33,8 @@ MIT License
 
 ## Features Implemented
 
+**Since all tests were conducted on Windows, there may be more issues on Linux.**
+
 - [x] Basic data generation functions
 
 - [x] Generating multiple sets of input and output data
