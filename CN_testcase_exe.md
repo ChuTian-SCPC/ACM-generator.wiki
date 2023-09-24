@@ -27,6 +27,49 @@ int main(int argc,char * argv[])
 }
 ```
 
+**示例**
+
+假设是一个最简单的A+B问题。
+
+比如在当前目录下面已经编译好了一个```data.exe```:
+
+```cpp
+#include<bits/stdc++.h>
+#include"generator.h"
+using namespace std;
+using namespace generator::all;
+int main(int argc,char * argv[])
+{
+	registerGen(argc,argv,1);
+	int a=opt<int>("a",1);
+	int b=opt<int>("b",2);
+	cout<<a<<" "<<b<<endl;
+	return 0;
+}
+```
+
+那么可以通过以下方式生成多组输入样例，并且可以通过命令行传参。
+
+```cpp
+#include<bits/stdc++.h>
+#include"generator.h"
+
+using namespace std;
+using namespace generator::all;
+
+int main()
+{
+    init_gen();
+    make_inputs_exe(1,1);
+    make_inputs_exe(2,2,"-a=%s -b=%d",to_string(36).c_str(),123);
+    return 0;
+}
+/*
+1.in 1 2
+2.in 36 123
+*/
+```
+
 ### 输出样例
 
 函数接口为：```void make_outputs_exe(int start,int end)```。
@@ -43,5 +86,30 @@ int main(int argc,char * argv[])
 
 工作目录下的`std`(Linux)
 
+**示例**
+
+对于上面的A+B问题，在当前目录下面已经编译好了一个```std.exe```。
+
+那么可以通过以下方式生成多组输出样例。
+
+```cpp
+#include<bits/stdc++.h>
+#include"generator.h"
+
+using namespace std;
+using namespace generator::all;
+
+int main()
+{
+    init_gen();
+    make_outputs_exe(1,2);
+    return 0;
+}
+/*
+1.out 3
+2.out 159
+*/
+```
+
 ### Todo
-- [ ] 支持自定义std和data的路径。
+- [x] 支持自定义std和data的路径。
