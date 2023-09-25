@@ -16,13 +16,15 @@ std::vector<T> rand_sum(int size,T sum,T min_part)
 
 ### 额外的函数接口
 
-#### std::vector<T> rand_vector(int size,std::function<T()> func)
+#### std::vector<T> rand_vector(int size,Func func)
 
-返回一个长度为 $n$ ,类型为`T`的数组，通过```std::function<T()>```决定它生成的方法。
+返回一个长度为 $n$ ,类型为`T`的数组，通过函数```func()```决定它生成的方法。
 
-#### std::vector<T> rand_vector(int from,int to,std::function<T()> func)
+#### std::vector<T> rand_vector(int from,int to,Func func)
 
-返回一个长度在 $[from,to]$ 之间,类型为`T`的数组，通过```std::function<T()>```决定它生成的方法。
+返回一个长度在 $[from,to]$ 之间,类型为`T`的数组，通过函数```func()```决定它生成的方法。
+
+**注意**：函数需为无传参的函数。
 
 **存在问题**：这样的方式可能不太灵活，但并未想到更好的方案。
 
