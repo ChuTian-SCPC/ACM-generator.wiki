@@ -86,5 +86,5 @@ long long rand_even(const char* format,...)
 
 用法与上面的`rand_int`类似。
 
-如果传入一个参数，`rand_odd`左边界默认为$1$,`rand_even`左边界默认为$0$。
+如果传入一个参数，`rand_odd`左边界默认为 $1$ ,`rand_even`左边界默认为 $0$ 。
 
