@@ -37,6 +37,8 @@
 
   - [自定义文件路径](CN_testcase_exe_change)
 
+- [增量添加](CN_testcase_fill)
+
 **对拍**
 
 - [本地对拍](CN_test_cmd)
