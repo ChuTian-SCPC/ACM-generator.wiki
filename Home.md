@@ -1,3 +1,1 @@
-[中文文档](CN_Home)
-
-[English Wiki](EN_Home)
+**目前此文档已废弃，使用文档请查看`guide`文件夹中的`home.md`**
